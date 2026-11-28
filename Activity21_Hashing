@@ -1,0 +1,57 @@
+import java.util.HashMap;
+
+public class Main {
+    public static void main(String[] args) {
+        HashMap<String, String> capitalCities = new HashMap<String, String>();
+
+        capitalCities.put("England", "London");
+        capitalCities.put("India", "New Delhi");
+        capitalCities.put("Austria", "Wien");
+        capitalCities.put("Norway", "Oslo");
+        capitalCities.put("Norway", "Oslo");
+        capitalCities.put("USA", "Washington DC");
+
+        System.out.println(capitalCities);
+
+        System.out.println(capitalCities.get("England"));
+
+        capitalCities.remove("England");
+        System.out.println(capitalCities);
+
+        capitalCities.clear();
+        System.out.println(capitalCities);
+    }
+}
+
+Line-by-Line Explanation
+import java.util.HashMap; — Imports the built-in HashMap class from the java.util package so the program can store data in key-value pairs using hashing.
+
+public class Main { — Declares the main public class named Main that holds the program.
+
+public static void main(String[] args) { — Defines the entry-point main method where Java starts executing the code.
+
+HashMap<String, String> capitalCities = new HashMap<String, String>(); — Creates a new empty HashMap object named capitalCities where both the keys (countries) and values (capitals) are String objects.
+
+capitalCities.put("England", "London"); — Adds the key "England" mapped to the value "London" into the hash map.
+
+capitalCities.put("India", "New Delhi"); — Adds the key "India" mapped to "New Delhi".
+
+capitalCities.put("Austria", "Wien"); — Adds the key "Austria" mapped to "Wien".
+
+capitalCities.put("Norway", "Oslo"); — Adds the key "Norway" mapped to "Oslo".
+
+capitalCities.put("Norway", "Oslo"); — Attempts to add "Norway" again; since HashMap keys must be unique, it overwrites the existing "Norway" entry instead of creating a duplicate.
+
+capitalCities.put("USA", "Washington DC"); — Adds the key "USA" mapped to "Washington DC".
+
+System.out.println(capitalCities); — Prints all current key-value pairs stored in capitalCities (unordered, based on each key's hash code).
+
+System.out.println(capitalCities.get("England")); — Retrieves and prints the value associated with the key "England" (London).
+
+capitalCities.remove("England"); — Deletes the "England" key and its value from the hash map.
+
+System.out.println(capitalCities); — Prints the updated HashMap showing that "England=London" has been removed.
+
+capitalCities.clear(); — Removes all remaining key-value pairs from capitalCities.
+
+System.out.println(capitalCities); — Prints {} to confirm the HashMap is now completely empty.
